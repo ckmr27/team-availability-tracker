@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Availability Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Dashboard</p>
+        <h1>Team Availability Tracker</h1>
+      </div>
+      <div class="status-summary">Live team status</div>
+    </header>
+
+    <section class="tracker-card">
+      <div class="card-header">
+        <div>
+          <h2>Team availability</h2>
+          <p>Click a badge to update the status instantly.</p>
+        </div>
+      </div>
+
+      <form id="add-member-form" class="add-member-form">
+        <div class="form-row">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Add a new team member" required />
+          </label>
+          <label>
+            Role
+            <input type="text" name="role" placeholder="Developer, Designer, etc." required />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Status
+            <select name="is_available">
+              <option value="true" selected>Available</option>
+              <option value="false">Busy</option>
+            </select>
+          </label>
+          <button type="submit" class="primary-button">Add employee</button>
+        </div>
+      </form>
+
+      <ul id="team-list" class="team-list">
+        <!-- Team members will be inserted here by script.js -->
+      </ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Python environment
+venv/
+ENV/
+.env
+
+# Bytecode files
+__pycache__/
+*.py[cod]
+
+# Local database file
+database/team.db
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary folders
+backend/__pycache__/
+frontend/__pycache__/
